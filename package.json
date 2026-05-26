@@ -1,0 +1,15 @@
+{
+  "name": "edu-navigator-root",
+  "version": "1.0.0",
+  "description": "Root configuration for EduNavigator College Discovery Platform MVP",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install-all": "npm install --workspaces --include=dev",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm run dev"
+  }
+}

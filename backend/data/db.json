@@ -1,0 +1,576 @@
+{
+  "colleges": [
+    {
+      "id": 1,
+      "name": "Indian Institute of Technology, Bombay (IITB)",
+      "shortName": "IIT Bombay",
+      "location": "Mumbai, Maharashtra",
+      "state": "Maharashtra",
+      "stream": "Engineering",
+      "fees": 220000,
+      "rating": 4.9,
+      "reviewsCount": 4,
+      "ownership": "Government",
+      "established": 1958,
+      "campusSize": "550 Acres",
+      "overview": "Indian Institute of Technology Bombay is a premier public technical and research university located in Powai, Mumbai. Established in 1958, IIT Bombay is renowned globally for its academic excellence, top-tier research, and highly successful alumni network. The institute offers a vibrant campus life with various cultural and technical festivals like Mood Indigo and Techfest.",
+      "courses": [
+        {
+          "name": "B.Tech Computer Science & Engineering",
+          "duration": "4 Years",
+          "fees": 220000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 68,
+          "cutoffGen2025": 62
+        },
+        {
+          "name": "B.Tech Electrical Engineering",
+          "duration": "4 Years",
+          "fees": 220000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 480,
+          "cutoffGen2025": 450
+        },
+        {
+          "name": "B.Tech Mechanical Engineering",
+          "duration": "4 Years",
+          "fees": 220000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 1500,
+          "cutoffGen2025": 1400
+        }
+      ],
+      "placements": {
+        "avgPackage": 2350000,
+        "highestPackage": 16800000,
+        "placementRate": 96,
+        "recruiters": ["Google", "Microsoft", "Qualcomm", "Apple", "McKinsey", "Goldman Sachs"]
+      },
+      "facilities": ["Wi-Fi", "Hostels", "Gym", "Sports Complex", "Library", "State-of-the-art Labs", "Hospital"]
+    },
+    {
+      "id": 2,
+      "name": "Indian Institute of Technology, Delhi (IITD)",
+      "shortName": "IIT Delhi",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "stream": "Engineering",
+      "fees": 225000,
+      "rating": 4.8,
+      "reviewsCount": 3,
+      "ownership": "Government",
+      "established": 1961,
+      "campusSize": "325 Acres",
+      "overview": "Located in Hauz Khas, New Delhi, IIT Delhi is one of the premier public engineering universities in India. Established in 1961, it has been declared an Institute of Eminence. IIT Delhi is known for its excellent research ecosystem, incubation center (FITT), and strong placement records with global tech leaders and consultancies.",
+      "courses": [
+        {
+          "name": "B.Tech Computer Science & Engineering",
+          "duration": "4 Years",
+          "fees": 225000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 115,
+          "cutoffGen2025": 105
+        },
+        {
+          "name": "B.Tech Mathematics and Computing",
+          "duration": "4 Years",
+          "fees": 225000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 350,
+          "cutoffGen2025": 320
+        },
+        {
+          "name": "B.Tech Electrical Engineering",
+          "duration": "4 Years",
+          "fees": 225000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 580,
+          "cutoffGen2025": 540
+        }
+      ],
+      "placements": {
+        "avgPackage": 2200000,
+        "highestPackage": 15000000,
+        "placementRate": 95,
+        "recruiters": ["Microsoft", "Google", "Uber", "Tower Research", "Boston Consulting Group", "Intel"]
+      },
+      "facilities": ["High-speed Wi-Fi", "Separate Hostels", "Modern Gym", "Swimming Pool", "24/7 Library", "Start-up Incubator"]
+    },
+    {
+      "id": 3,
+      "name": "Birla Institute of Technology and Science, Pilani (BITS)",
+      "shortName": "BITS Pilani",
+      "location": "Pilani, Rajasthan",
+      "state": "Rajasthan",
+      "stream": "Engineering",
+      "fees": 475000,
+      "rating": 4.7,
+      "reviewsCount": 3,
+      "ownership": "Private",
+      "established": 1964,
+      "campusSize": "328 Acres",
+      "overview": "BITS Pilani is a highly prominent private deemed university known for its strict meritocracy (no reservation quotas) and its famous 'Zero Attendance Policy'. BITS Pilani offers top-tier engineering programs and maintains a robust Practice School (internship) system that connects students directly with industry leaders.",
+      "courses": [
+        {
+          "name": "B.E. Computer Science",
+          "duration": "4 Years",
+          "fees": 475000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 331,
+          "cutoffGen2025": 325
+        },
+        {
+          "name": "B.E. Electronics & Communication",
+          "duration": "4 Years",
+          "fees": 475000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 295,
+          "cutoffGen2025": 288
+        },
+        {
+          "name": "B.E. Mechanical Engineering",
+          "duration": "4 Years",
+          "fees": 450000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 240,
+          "cutoffGen2025": 235
+        }
+      ],
+      "placements": {
+        "avgPackage": 1900000,
+        "highestPackage": 8300000,
+        "placementRate": 93,
+        "recruiters": ["Nvidia", "Oracle", "Cisco", "Amazon", "J.P. Morgan", "Salesforce"]
+      },
+      "facilities": ["Wi-Fi", "Student Activity Center", "Practice School", "Labs", "Cricket Ground", "Auditorium"]
+    },
+    {
+      "id": 4,
+      "name": "National Institute of Technology, Tiruchirappalli (NITT)",
+      "shortName": "NIT Trichy",
+      "location": "Tiruchirappalli, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "stream": "Engineering",
+      "fees": 145000,
+      "rating": 4.6,
+      "reviewsCount": 2,
+      "ownership": "Government",
+      "established": 1964,
+      "campusSize": "800 Acres",
+      "overview": "National Institute of Technology, Tiruchirappalli (also known as NIT Trichy) is consistently ranked as the #1 National Institute of Technology in India by NIRF. Offering excellent undergraduate and postgraduate programs in engineering, technology, and science, it possesses one of the largest campus footprints in southern India.",
+      "courses": [
+        {
+          "name": "B.Tech Computer Science & Engineering",
+          "duration": "4 Years",
+          "fees": 145000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 1500,
+          "cutoffGen2025": 1420
+        },
+        {
+          "name": "B.Tech Electronics & Communication Engineering",
+          "duration": "4 Years",
+          "fees": 145000,
+          "exam": "JEE Main",
+          "cutoffGen2024": 3500,
+          "cutoffGen2025": 3350
+        }
+      ],
+      "placements": {
+        "avgPackage": 1550000,
+        "highestPackage": 5200000,
+        "placementRate": 94,
+        "recruiters": ["Samsung", "Texas Instruments", "Microsoft", "Qualcomm", "L&T", "Paytm"]
+      },
+      "facilities": ["800-acre Campus", "Central Library", "Sports Stadia", "Hospital", "Student Mess", "Computer Center"]
+    },
+    {
+      "id": 5,
+      "name": "All India Institute of Medical Sciences (AIIMS)",
+      "shortName": "AIIMS Delhi",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "stream": "Medical",
+      "fees": 1628,
+      "rating": 4.9,
+      "reviewsCount": 2,
+      "ownership": "Government",
+      "established": 1956,
+      "campusSize": "115 Acres",
+      "overview": "AIIMS Delhi is the pinnacle of medical education and research in India. Established in 1956, it boasts an incredibly competitive admission process through the NEET exam. With negligible fees and access to a massive patient database, students receive top-notch clinical exposure and research opportunities that are globally peerless.",
+      "courses": [
+        {
+          "name": "MBBS",
+          "duration": "5.5 Years",
+          "fees": 1628,
+          "exam": "NEET",
+          "cutoffGen2024": 55,
+          "cutoffGen2025": 50
+        }
+      ],
+      "placements": {
+        "avgPackage": 1800000,
+        "highestPackage": 4500000,
+        "placementRate": 100,
+        "recruiters": ["AIIMS Residency", "Apollo Hospitals", "Fortis Healthcare", "Max Healthcare", "Global Research Fellowships"]
+      },
+      "facilities": ["Super Specialty Hospital", "Medical Labs", "Low-cost Hostel", "Library", "Swimming Pool", "Research Wings"]
+    },
+    {
+      "id": 6,
+      "name": "Kasturba Medical College (KMC)",
+      "shortName": "KMC Manipal",
+      "location": "Manipal, Karnataka",
+      "state": "Karnataka",
+      "stream": "Medical",
+      "fees": 1780000,
+      "rating": 4.5,
+      "reviewsCount": 2,
+      "ownership": "Private",
+      "established": 1953,
+      "campusSize": "200 Acres",
+      "overview": "Kasturba Medical College (KMC) Manipal is one of India's premier private medical colleges. Founded in 1953, it is recognized for its outstanding infrastructure, world-class simulation center, and extensive clinical collaborations. KMC degree is recognized globally, attracting students from over 30 countries.",
+      "courses": [
+        {
+          "name": "MBBS",
+          "duration": "5.5 Years",
+          "fees": 1780000,
+          "exam": "NEET",
+          "cutoffGen2024": 45000,
+          "cutoffGen2025": 42000
+        }
+      ],
+      "placements": {
+        "avgPackage": 1200000,
+        "highestPackage": 3000000,
+        "placementRate": 98,
+        "recruiters": ["Manipal Hospital", "Max Healthcare", "Narayan Hrudayalaya", "NHS UK", "Columbia Asia"]
+      },
+      "facilities": ["Manipal Simulation Center", "State-of-the-art Anatomy Museum", "AC Hostels", "Massive Library", "Indoor Sports Arena"]
+    },
+    {
+      "id": 7,
+      "name": "Indian Institute of Management, Ahmedabad (IIMA)",
+      "shortName": "IIM Ahmedabad",
+      "location": "Ahmedabad, Gujarat",
+      "state": "Gujarat",
+      "stream": "Management",
+      "fees": 1250000,
+      "rating": 4.9,
+      "reviewsCount": 2,
+      "ownership": "Government",
+      "established": 1961,
+      "campusSize": "106 Acres",
+      "overview": "IIM Ahmedabad is widely regarded as the best business school in India and one of the finest globally. Famously known for its iconic red-brick Louis Kahn campus, IIMA utilizes case-based learning methodology to train future CEOs and global business leaders. Admissions are highly selective through the CAT exam.",
+      "courses": [
+        {
+          "name": "Post Graduate Program in Management (MBA)",
+          "duration": "2 Years",
+          "fees": 1250000,
+          "exam": "CAT",
+          "cutoffGen2024": 99.9,
+          "cutoffGen2025": 99.85
+        }
+      ],
+      "placements": {
+        "avgPackage": 3280000,
+        "highestPackage": 11500000,
+        "placementRate": 100,
+        "recruiters": ["McKinsey & Company", "Boston Consulting Group", "Goldman Sachs", "Morgan Stanley", "Tata Group", "HUL"]
+      },
+      "facilities": ["Louis Kahn Heritage Campus", "Case Discussion Rooms", "IMDC AC Hostels", "Harvard Case Access", "Sports Arena"]
+    },
+    {
+      "id": 8,
+      "name": "Indian Institute of Management, Bangalore (IIMB)",
+      "shortName": "IIM Bangalore",
+      "location": "Bengaluru, Karnataka",
+      "state": "Karnataka",
+      "stream": "Management",
+      "fees": 1225000,
+      "rating": 4.8,
+      "ownership": "Government",
+      "established": 1973,
+      "campusSize": "100 Acres",
+      "reviewsCount": 2,
+      "overview": "IIMB is a top-ranked graduate school of management located in the tech-capital Bengaluru. Sprawled across a scenic, green stone-walled campus, the school is famous for its emphasis on entrepreneurship, analytics, and strong tie-ups with multinational technology and finance giants.",
+      "courses": [
+        {
+          "name": "Post Graduate Program in Management (MBA)",
+          "duration": "2 Years",
+          "fees": 1225000,
+          "exam": "CAT",
+          "cutoffGen2024": 99.8,
+          "cutoffGen2025": 99.75
+        }
+      ],
+      "placements": {
+        "avgPackage": 3150000,
+        "highestPackage": 9500000,
+        "placementRate": 100,
+        "recruiters": ["Brain & Company", "McKinsey", "Avendus Capital", "Microsoft", "Amazon", "Flipkart"]
+      },
+      "facilities": ["Green Campus", "NSRCEL Startup Incubator", "Executive Center", "Modern Hostels", "Gym & Squash Courts"]
+    },
+    {
+      "id": 9,
+      "name": "Faculty of Management Studies, Delhi University (FMS)",
+      "shortName": "FMS Delhi",
+      "location": "New Delhi, Delhi",
+      "state": "Delhi",
+      "stream": "Management",
+      "fees": 100000,
+      "rating": 4.7,
+      "reviewsCount": 2,
+      "ownership": "Government",
+      "established": 1954,
+      "campusSize": "5 Acres",
+      "overview": "Faculty of Management Studies (FMS), Delhi is famously known as the 'ROI King' of business education in India. Operating under Delhi University, it charges extremely nominal fees while delivering placements at par with the top IIMs, making it one of the most sought-after colleges for MBA aspirants.",
+      "courses": [
+        {
+          "name": "MBA",
+          "duration": "2 Years",
+          "fees": 100000,
+          "exam": "CAT",
+          "cutoffGen2024": 99.5,
+          "cutoffGen2025": 99.4
+        }
+      ],
+      "placements": {
+        "avgPackage": 2800000,
+        "highestPackage": 5800000,
+        "placementRate": 100,
+        "recruiters": ["EY Parthenon", "PwC", "TAS", "HUL", "L'Oreal", "Axis Bank"]
+      },
+      "facilities": ["Central Campus Location", "DU Library Access", "Seminar Halls", "Computer Lab", "Corporate Relation Center"]
+    }
+  ],
+  "users": [],
+  "reviews": [
+    {
+      "id": 1,
+      "collegeId": 1,
+      "username": "rohit_sharma",
+      "rating": 5,
+      "comment": "IIT Bombay has the best culture! Mood Indigo is spectacular, and academics are challenging but highly rewarding. Placement opportunities are unmatched.",
+      "date": "2026-02-15"
+    },
+    {
+      "id": 2,
+      "collegeId": 1,
+      "username": "shreya_g",
+      "rating": 5,
+      "comment": "CSE department is amazing. Professors are globally recognized. Campus location by the lake is peaceful.",
+      "date": "2026-03-10"
+    },
+    {
+      "id": 3,
+      "collegeId": 1,
+      "username": "rahul_k",
+      "rating": 4,
+      "comment": "Great infrastructure and labs, although hostel food could be improved. Research labs are top-notch.",
+      "date": "2026-04-01"
+    },
+    {
+      "id": 4,
+      "collegeId": 1,
+      "username": "amit_patel",
+      "rating": 5,
+      "comment": "Loved the placement process, got hired by Google. The competitive environment keeps you on your toes.",
+      "date": "2026-05-18"
+    },
+    {
+      "id": 5,
+      "collegeId": 2,
+      "username": "deepak_y",
+      "rating": 5,
+      "comment": "IIT Delhi is located in the heart of Delhi, which is a massive advantage. Hauz Khas village nearby is a great hangout. Placements are super solid.",
+      "date": "2026-01-20"
+    },
+    {
+      "id": 6,
+      "collegeId": 2,
+      "username": "priya_singh",
+      "rating": 4,
+      "comment": "Academics are very intense. You will have exams almost every alternative week. But the learning and peer group are worth it.",
+      "date": "2026-03-24"
+    },
+    {
+      "id": 7,
+      "collegeId": 2,
+      "username": "vivek_j",
+      "rating": 5,
+      "comment": "The startup culture is unmatched. FITT incubator helps a lot if you want to build something of your own. Highly recommended.",
+      "date": "2026-04-12"
+    },
+    {
+      "id": 8,
+      "collegeId": 3,
+      "username": "kunal_s",
+      "rating": 5,
+      "comment": "No reservations at BITS means the quality of students is incredibly uniform. The Practice School system got me an internship at Nvidia, which converted to a full-time role.",
+      "date": "2025-11-05"
+    },
+    {
+      "id": 9,
+      "collegeId": 3,
+      "username": "neha_r",
+      "rating": 4,
+      "comment": "Fees are very high compared to IITs/NITs, but the infrastructure and flexibility of course selection make up for it. Zero attendance policy is a boon.",
+      "date": "2026-02-28"
+    },
+    {
+      "id": 10,
+      "collegeId": 3,
+      "username": "arpit_g",
+      "rating": 5,
+      "comment": "Excellent club activities and campus atmosphere. BITSians help each other out through a massive network.",
+      "date": "2026-05-10"
+    },
+    {
+      "id": 11,
+      "collegeId": 4,
+      "username": "madhavan_n",
+      "rating": 4,
+      "comment": "NIT Trichy is the absolute best NIT in India. Massive campus, although weather is very hot. Placements are amazing.",
+      "date": "2026-02-12"
+    },
+    {
+      "id": 12,
+      "collegeId": 4,
+      "username": "siddharth_m",
+      "rating": 5,
+      "comment": "State of the art labs and coding environment. Highly recommend the CSE branch.",
+      "date": "2026-04-20"
+    },
+    {
+      "id": 13,
+      "collegeId": 5,
+      "username": "doc_ananya",
+      "rating": 5,
+      "comment": "AIIMS Delhi is a dream. Tuition fees are virtually zero. The clinical exposure you get here is unmatched globally due to the patient load.",
+      "date": "2025-12-15"
+    },
+    {
+      "id": 14,
+      "collegeId": 5,
+      "username": "dr_rohan",
+      "rating": 5,
+      "comment": "Exceptional residency opportunities. Fully furnished hosteling and awesome campus research resources.",
+      "date": "2026-03-05"
+    },
+    {
+      "id": 15,
+      "collegeId": 6,
+      "username": "dr_karan",
+      "rating": 4,
+      "comment": "KMC Manipal offers top-notch clinical simulation centers. The town of Manipal is beautiful and fully student-centric. Cost is high but worth it.",
+      "date": "2026-02-10"
+    },
+    {
+      "id": 16,
+      "collegeId": 6,
+      "username": "simran_v",
+      "rating": 5,
+      "comment": "Manipal has a peaceful library and modern, global-standard research labs. Great study environment.",
+      "date": "2026-04-18"
+    },
+    {
+      "id": 17,
+      "collegeId": 7,
+      "username": "mba_aspirant",
+      "rating": 5,
+      "comment": "WAC (Written Analysis and Communication) classes are tough, but the case study method is brilliant. The reputation of IIMA opens doors globally.",
+      "date": "2026-01-15"
+    },
+    {
+      "id": 18,
+      "collegeId": 7,
+      "username": "consultant_guy",
+      "rating": 5,
+      "comment": "Top consulting firms pick the best brains here. Highly intense culture, sleep is a luxury. Highly rewarding.",
+      "date": "2026-04-05"
+    },
+    {
+      "id": 19,
+      "collegeId": 8,
+      "username": "tech_pm",
+      "rating": 5,
+      "comment": "Beautiful stone campus in Bengaluru. Strong entrepreneurship cell (NSRCEL) and tech sector alignment.",
+      "date": "2026-02-22"
+    },
+    {
+      "id": 20,
+      "collegeId": 8,
+      "username": "finance_fin",
+      "rating": 4,
+      "comment": "Incredible finance professor lineup. Excellent corporate relationships and nice, clean hostels.",
+      "date": "2026-03-30"
+    },
+    {
+      "id": 21,
+      "collegeId": 9,
+      "username": "roi_lover",
+      "rating": 5,
+      "comment": "Best ROI on the planet! 2 lakhs fees, and 28+ LPA average package. You get DU student perks and a tight-knit, collaborative batch.",
+      "date": "2026-01-05"
+    },
+    {
+      "id": 22,
+      "collegeId": 9,
+      "username": "ritika_s",
+      "rating": 4,
+      "comment": "Campus is small compared to IIMs, but access to Delhi resources and parity in placements is unmatched.",
+      "date": "2026-03-12"
+    }
+  ],
+  "discussions": [
+    {
+      "id": 1,
+      "collegeId": 1,
+      "question": "Is it possible to branch change to CSE after 1st year at IIT Bombay?",
+      "askedBy": "aspirant_2026",
+      "date": "2026-04-20",
+      "answers": [
+        {
+          "answeredBy": "rohit_sharma",
+          "text": "Yes, but it is extremely difficult. You need a CGPA around 9.8+ in your first year. Very few seats (usually 2-3) are opened up for branch change to CSE.",
+          "date": "2026-04-21"
+        },
+        {
+          "answeredBy": "shreya_g",
+          "text": "Agreed, it requires almost perfect grades. It's safer to join only if you are okay with your allotted branch.",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "collegeId": 3,
+      "question": "What is the BITSAT score needed for CSE in Pilani campus?",
+      "askedBy": "bits_hopeful",
+      "date": "2026-05-02",
+      "answers": [
+        {
+          "answeredBy": "kunal_s",
+          "text": "Generally you need around 320-330 out of 390. Cutoffs vary each year depending on paper difficulty, but aiming for 330+ is a safe zone.",
+          "date": "2026-05-03"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "collegeId": 5,
+      "question": "How is the clinical exposure for MBBS freshers at AIIMS Delhi?",
+      "askedBy": "neet_crack",
+      "date": "2026-05-10",
+      "answers": [
+        {
+          "answeredBy": "doc_ananya",
+          "text": "It is unparalleled. From the 2nd year onwards, you start posting in wards. The OPD receives thousands of patients daily, exposing you to rare clinical cases that you won't see anywhere else.",
+          "date": "2026-05-11"
+        }
+      ]
+    }
+  ]
+}
